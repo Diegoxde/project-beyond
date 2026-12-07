@@ -34,8 +34,10 @@ section[id]{padding-block:46px;border-top:1px solid var(--line)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:12px}
 .card{background:#1d1927;border:1px solid var(--line);border-radius:16px;padding:20px}
 .card p{margin:0}
-.donate{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-.donate img{width:min(220px,100%);height:auto;border-radius:12px;background:#fff;padding:10px}
+.nav-kofi{background:#ffccb8;color:#36170d;border-radius:6px;padding:6px 9px;font-weight:700}
+.donate{display:flex;align-items:center;justify-content:space-between;gap:16px 30px;flex-wrap:wrap;padding:22px;border:1px solid #8e5847;border-radius:15px;background:#34251f}
+.donate p{margin:0;color:#f4e4dc}
+.button.kofi{background:#ffccb8;color:#36170d}
 footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.hero img{max-width:600px}}
 </style>
@@ -43,7 +45,7 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
 <body>
 <header><div class="wrap">
 <strong>DiegOS Studio</strong>
-<nav aria-label="Navegación principal"><a href="#funciones">Funciones</a><a href="#descarga">Descarga</a><a href="#donaciones">Apoyar con Yape</a><a href="https://github.com/Diegoxde/project-beyond">GitHub</a></nav>
+<nav aria-label="Navegación principal"><a href="#funciones">Funciones</a><a href="#descarga">Descarga</a><a class="nav-kofi" href="https://ko-fi.com/diegosstudio">Apoyar en Ko-fi</a><a href="https://github.com/Diegoxde/project-beyond">GitHub</a></nav>
 </div></header>
 <main class="wrap">
 <section class="hero">
@@ -78,10 +80,7 @@ footer{padding-block:24px;border-top:1px solid var(--line);color:var(--muted);fo
 </section>
 <section id="donaciones">
 <h2>Apoya a Project Beyond</h2>
-<div class="donate">
-<img src="./assets/yape_qr_2026-10-22T19-02-26.png" alt="Código QR para apoyar a Project Beyond mediante Yape" loading="lazy">
-<p>Puedes apoyar el desarrollo independiente de DiegOS Studio mediante Yape.<br><strong>Titular</strong> · Estela Aurora Chicoma Perleche</p>
-</div>
+<div class="donate"><p>Tu aporte ayuda al desarrollo de Wear Fit y Project Beyond.</p><a class="button kofi" href="https://ko-fi.com/diegosstudio">Apoyar en Ko-fi</a></div>
 </section>
 </main>
 <footer><div class="wrap">Project Beyond es un proyecto independiente de DiegOS Studio. Samsung, Google y WhatsApp no patrocinan ni respaldan esta modificación.</div></footer>

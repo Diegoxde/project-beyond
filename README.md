@@ -6,7 +6,7 @@
 
 Una nueva interfaz para la **Samsung Galaxy Fit3**.
 
-[Descargar Wear Fit 1](https://github.com/Diegoxde/project-beyond/releases/tag/3.0.0) · [Léeme antes de instalar](./LEEME-ANTES-DE-INSTALAR.md) · [Página de presentación](./index.html)
+[Descargar Wear Fit 1](https://github.com/Diegoxde/project-beyond/releases/tag/3.0.0) · [Léeme antes de instalar](./LEEME-ANTES-DE-INSTALAR.md) · [Página de presentación](./index.html) · **[Apoyar en Ko-fi](https://ko-fi.com/diegosstudio)**
 
 </div>
 
@@ -39,11 +39,9 @@ Wear Fit adapta ideas de navegación de Wear OS y One UI Watch a la pantalla rec
 
 ## Apoya a Project Beyond
 
-Puedes apoyar el desarrollo de DiegOS Studio mediante Yape.
+**[Apoyar a DiegOS Studio en Ko-fi](https://ko-fi.com/diegosstudio)**
 
-![Código QR para donaciones por Yape](./assets/yape_qr_2026-10-22T19-02-26.png)
-
-**Titular** · Estela Aurora Chicoma Perleche
+Tu aporte ayuda al desarrollo de Wear Fit y de las próximas versiones de Project Beyond.
 
 ## Créditos
 
