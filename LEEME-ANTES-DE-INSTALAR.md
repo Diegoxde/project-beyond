@@ -1,145 +1,90 @@
-# PROJECT BEYOND — LÉEME ANTES DE INSTALAR
+# WEAR FIT 1 · LÉEME ANTES DE INSTALAR
 
-**Publicación:** Project Beyond v2  
-**Desarrollador:** DiegOS Studio  
-**Dispositivo objetivo:** Samsung Galaxy Fit3 (SM-R390)  
-**Firmware base:** R390XXU0AZA3  
-**Estado:** experimental; probado por el desarrollador en un reloj real. La Galería y la transferencia de fotos se reportan estables tras la corrección.
+**Project Beyond v3 · DiegOS Studio · 7 de diciembre de 2026**
 
----
+Wear Fit lleva a la **Samsung Galaxy Fit3** un nuevo cajón de aplicaciones, controles rápidos y notificaciones, además de apps para ver fotos, escribir, jugar y controlar la cámara del teléfono. Toma como referencia la navegación de Wear OS y One UI Watch y la adapta a la pantalla rectangular y al firmware original de la Fit3. Es un proyecto independiente de DiegOS Studio.
 
-## 1. ¿Qué es Project Beyond?
+## Compatibilidad y archivos
 
-**Project Beyond** es un proyecto independiente que modifica componentes adicionales de la interfaz de Samsung Galaxy Fit3 para experimentar con aplicaciones, juegos y nuevas formas de interacción.
+| Componente | Requisito o archivo |
+| --- | --- |
+| **Reloj** | Samsung Galaxy Fit3 **SM-R390** con firmware base **R390XXU0AZA3** |
+| **Firmware Wear Fit 1** | `WEARFIT-for-fit3.bin` |
+| **Beyond Bridge** | `BeyondBridge-v1.apk` · versión interna **0.11** · Android **8.0 o superior** en teléfonos **ARM64** |
 
-Parte del trabajo de FreeMyFit3 e incorpora una interfaz adicional con galería de imágenes, teclado QWERTY y juegos.
+Instala el **BIN** en el reloj. El **APK** se instala en el teléfono y hace falta para sincronizar WhatsApp, transferir fotos desde Android y usar el visor de Cámara remota.
 
-El objetivo es ampliar las posibilidades del reloj sin reemplazar intencionalmente el bootloader ni las particiones originales. Esto no significa que la modificación esté libre de riesgos.
+| Archivo | SHA-256 |
+| --- | --- |
+| `WEARFIT-for-fit3.bin` | `eec2c00494ba10f5ad1b581af1253a70a6dd365f47cd5eaecb8d47e6c067c8e8` |
+| `BeyondBridge-v1.apk` | `728acf1086b1a93b4ea242b94438a22b329b6bf732bd263bd1fbcd5cdc5f96a8` |
 
-**Project Beyond no es un producto oficial de Samsung, no está afiliado a Samsung ni está respaldado por la empresa.**
+## Qué incluye Wear Fit 1
 
-## 2. Compatibilidad
+| Función | Qué puedes hacer |
+| --- | --- |
+| **Arranque y bienvenida** | Ver la animación de Wear Fit y recorrer cinco pantallas con las novedades la primera vez que aparece la carátula tras actualizar. Puedes avanzar o saltar el recorrido. |
+| **Cajón de aplicaciones** | Deslizar desde la carátula hacia arriba para ver las apps del sistema y las de Wear Fit en una sola lista. La apertura circular parte del punto que tocas y difumina el cajón alrededor. |
+| **Centro de control** | Deslizar hacia abajo para ajustar el brillo y acceder a modos como Vibrar, No molestar, Sueño y Teatro. El panel incluye páginas de controles, hora, batería e indicadores de conexión. |
+| **Notificaciones** | Deslizar hacia la derecha para leer las tarjetas con icono, origen y hora. Toca una tarjeta para ver el detalle y usa **Responder** cuando el aviso lo permita. **Más avisos** o el botón superior derecho abren la bandeja original. |
+| **Cámara remota** | Abrir desde la Fit3 un visor en color de la cámara trasera del teléfono. Puedes encuadrarte desde la muñeca y tomar la foto con un temporizador de tres segundos. La foto se guarda en el teléfono. |
+| **Galería** | Ver hasta **24 fotos** con su encuadre completo. El doble toque alterna entre el tamaño original, **2×** y **3×**. Desliza a izquierda o derecha para cambiar de foto, o arrastra en vertical o diagonal para recorrer la imagen ampliada. |
+| **WhatsApp** | Leer hasta cinco conversaciones recientes y enviar mensajes desde el reloj. El chat más reciente admite hasta **20 mensajes**. La app muestra fotos de perfil cuando están disponibles e incluye emojis y stickers estáticos recientes. |
+| **Notas y teclado QWERTY** | Crear, editar y borrar hasta **seis notas** guardadas en el reloj. El teclado con el diseño de Wear Fit también se usa para escribir en WhatsApp y responder a los avisos compatibles. |
+| **Órbita Rota** | Jugar **diez niveles originales**. Los portales alternan entre el personaje de salto, la nave, la onda y la rueda. El progreso se guarda en la Fit3. |
 
-Esta versión está destinada exclusivamente a:
+En **Información de software** puedes comprobar **Project Beyond v3** y **Wear Fit 1** junto a la versión base.
 
-- **Modelo:** Samsung Galaxy Fit3 SM-R390.
-- **Firmware base:** R390XXU0AZA3.
-- **Archivo de v2 esperado:** `fit3-apps-ui-v28.bin`.
+## Antes de instalar
 
-No instales el paquete en otros modelos, variantes o versiones de firmware sin verificar previamente su compatibilidad.
+1. Comprueba que el modelo y el firmware base coincidan con los de esta publicación.
+2. Carga el reloj al menos al **50 %**. Guarda copias de tus fotos y otros datos importantes.
+3. Ten a mano el firmware original de tu modelo y un procedimiento de recuperación que ya hayas verificado. Restablecer de fábrica borra datos y emparejamientos, y la recuperación del firmware original requiere su propio procedimiento. [Guía de instalación y recuperación](https://github.com/Diegoxde/project-beyond/blob/main/docs/INSTALACION.md)
+4. Descarga los archivos de la publicación oficial y comprueba su SHA-256. [Publicaciones de Project Beyond](https://github.com/Diegoxde/project-beyond/releases)
+5. Instala el BIN con un flasher compatible y sigue las instrucciones de su autor. Mantén la conexión y deja que termine antes de volver a usar el reloj. [fit3-flasher de yuriyurin](https://github.com/yuriyurin/fit3-flasher)
 
-Una vez instalada una versión modificada, no necesariamente hace falta volver al firmware original ni restablecer de fábrica para instalar una actualización compatible. Sin embargo, no se garantiza que cualquier salto entre versiones funcione: revisa las notas de cada publicación y no instales actualizaciones no validadas.
+Si vienes de otra versión modificada, comprueba la compatibilidad de esa actualización antes de flashear. Una instalación fallida o interrumpida puede causar pérdida de datos o dejar el reloj bloqueado.
 
-## 3. ¿Qué funciona y qué no?
+## Cómo usar Beyond Bridge
 
-Los siguientes resultados corresponden a pruebas del desarrollador en un reloj real. No garantizan el mismo comportamiento en todos los dispositivos.
+Instala el APK, abre Beyond Bridge y comprueba que la Fit3 esté emparejada por Bluetooth. Concede los permisos que pida cada función.
 
-| Función | Estado en v2 |
-|---|---|
-| Pantalla táctil | La respuesta mejoró notablemente. Los fallos son ahora poco frecuentes, según las pruebas del desarrollador. |
-| Launcher Apps extras | Responde mucho mejor que antes; todavía pueden ocurrir fallos ocasionales. |
-| Galería | Estable según las pruebas actuales; la transferencia de fotografías desde el HTML del PC ya fue corregida. |
-| Teclado QWERTY | Funciona, pero a veces presenta pequeños retrasos y puede registrar dos o tres teclas adicionales. Es un fallo poco frecuente. |
-| Juego Cubo | Jugable; puede congelarse brevemente en ocasiones. Inspirado en Geometry Dash. |
-| Super Hex | Sigue inestable y presenta problemas de rendimiento. No se recomienda para jugar con regularidad por ahora. Inspirado en Super Hexagon. |
+### Cámara remota
 
-### Mejoras táctiles de v2
+1. En Beyond Bridge, entra en **Cámara remota → Activar apertura desde la Fit3** y confirma la asociación del reloj en Android. Esto se configura una vez.
+2. Con el teléfono desbloqueado, abre **Cámara** desde el cajón de la Fit3. Beyond Bridge abrirá el visor en el teléfono y enviará la vista previa al reloj.
+3. Encuadra y pulsa el disparador en el reloj. La cuenta atrás dura **tres segundos** y la foto aparecerá en la galería del teléfono.
 
-v2 se centra en mejorar la respuesta táctil del launcher, la Galería y el teclado. La nueva estrategia consulta periódicamente el panel táctil y determina la liberación del dedo mediante muestras consecutivas sin contacto. También protege las pantallas nuevas para que no reaccionen a un dedo que sigue apoyado desde la pantalla anterior.
+La vista previa utiliza imágenes de baja resolución por Bluetooth y su cadencia depende de la conexión. Si Android impide la apertura directa, abre el visor desde la notificación de Beyond Bridge o usa **Iniciar visor** en el teléfono. El botón **Original** abre el disparador de Samsung cuando está disponible para tu teléfono.
 
-En las pruebas realizadas, los problemas que antes podían exigir muchos intentos son ahora poco frecuentes. **La mejora es importante, pero no significa que todos los errores táctiles estén eliminados.**
+### WhatsApp
 
-El teclado conserva un problema ocasional: puede retrasarse un poco o registrar dos o tres teclas adicionales. Este comportamiento sigue pendiente de optimización.
+1. En Beyond Bridge, abre **WhatsApp**, escribe tu número con el prefijo del país y toca **Generar código**.
+2. En WhatsApp, entra en **Dispositivos vinculados → Vincular un dispositivo → Vincular con número de teléfono** e introduce el código. Si necesitas ver ambas apps al mismo tiempo, puedes usar pantalla dividida.
+3. Vuelve a Beyond Bridge, toca **Activar sincronización** y elige tu Fit3. Abre **WhatsApp** en el cajón del reloj para leer y responder.
 
-No se ha confirmado que la respuesta táctil mejore simplemente por usar el reloj durante más tiempo.
+La sincronización funciona en segundo plano con el servicio activo, Bluetooth, conexión a Internet en el teléfono y la sesión vinculada. El historial depende de los mensajes que WhatsApp entregue a la sesión. Puedes detener la sincronización desde Beyond Bridge. [Ayuda de WhatsApp para vincular por número](https://faq.whatsapp.com/1324084875126592)
 
-### Galería y transferencia de fotos
+### Transferir fotos
 
-El desarrollador informa que corrigió el problema de transferencias repetidas. La Galería y el envío de fotografías se consideran estables en las pruebas actuales. Como con cualquier herramienta experimental, se recomienda conservar copias de las fotos importantes en el PC.
+Abre **Beyond Bridge → Galería → Elegir fotos → Enviar a la Fit3**. Espera a que termine la transferencia y abre **Galería** en el reloj. Si la Galería ya estaba abierta, vuelve a entrar para que lea la lista nueva.
 
-### Juegos
+## Si algo falla
 
-Cubo se puede jugar, aunque puede presentar pausas ocasionales. Super Hex continúa inestable y su rendimiento sigue pendiente de optimización. La mejora táctil de v2 no significa que Super Hex se haya corregido.
+- **El visor tarda o se congela.** Comprueba Bluetooth, el permiso de cámara y el estado del servicio en Beyond Bridge. Cuando el reloj deja de recibir imágenes, muestra un aviso de conexión.
+- **Un aviso aparece sin acción de respuesta.** Abre su detalle o consulta la bandeja original. Las respuestas dependen del tipo de notificación y de la app que la envió.
+- **WhatsApp deja de actualizarse.** Comprueba que la sesión siga vinculada y que la sincronización esté activa. Verifica también Internet y Bluetooth en el teléfono.
+- **El reloj se bloquea o se reinicia.** Registra qué pantalla o gesto provocó el fallo y qué archivos instalaste. Para una instalación interrumpida, usa el procedimiento de recuperación comprobado para tu unidad. [Reportar un problema en GitHub](https://github.com/Diegoxde/project-beyond/issues)
 
-## 4. Antes de instalar
+Se verificó la integridad de los archivos y se probaron en emulación la navegación, las notificaciones y el arranque. El comportamiento del visor, el ritmo de actualización y la sincronización pueden variar con el reloj, el teléfono y la versión de Android.
 
-- Comprueba que el modelo y el firmware coincidan con los indicados en la sección de compatibilidad.
-- Asegúrate de tener al menos un **50 % de batería**.
-- Conserva una copia del firmware original correspondiente a tu dispositivo.
-- Comprueba que dispones de un procedimiento de recuperación compatible antes de comenzar.
-- Descarga el paquete desde una fuente confiable y verifica que el archivo sea el esperado.
-- Cierra Galaxy Wearable y otros programas que puedan interferir con la conexión Bluetooth, siguiendo las instrucciones del flasher.
+## Créditos
 
-**Restablecer el reloj a los valores de fábrica no devuelve por sí solo el firmware original.** Tampoco debe asumirse que es necesario restablecer de fábrica para cada actualización compatible.
+- **DiegOS Studio** — desarrollo de Project Beyond, Wear Fit y Beyond Bridge.
+- **Musicalista** — FreeMyFit3, proyecto base y referencia. [FreeMyFit3](https://github.com/Musicalista/freemyfit3)
+- **yuriyurin** — autor de la herramienta externa de instalación. [fit3-flasher](https://github.com/yuriyurin/fit3-flasher)
+- **LVGL** — biblioteca gráfica. [LVGL](https://github.com/lvgl/lvgl)
+- **Roy Ashbrook** — parte de la lógica de plataformas de Órbita Rota se adaptó de Cube Dash, bajo licencia MIT. [Cube Dash](https://github.com/royashbrook/clonedash/tree/1dc6745054e94797a7fd9ac461419371adfbc1d2)
+- **whatsmeow y Noto Emoji** — biblioteca de vinculación de WhatsApp y arte de emojis. [whatsmeow](https://github.com/tulir/whatsmeow) · [Noto Emoji](https://github.com/googlefonts/noto-emoji)
 
-Si no puedes confirmar cómo recuperar el reloj en caso de fallo, no continúes.
-
-## 5. Instalación
-
-Estos pasos son orientativos y no sustituyen las instrucciones específicas del paquete y de la herramienta de flasheo.
-
-1. Confirma que tienes una Galaxy Fit3 SM-R390 con firmware base R390XXU0AZA3.
-2. Prepara la batería, conserva el firmware original y comprueba el procedimiento de recuperación.
-3. Cierra Galaxy Wearable y otras aplicaciones que puedan interferir con Bluetooth.
-4. Abre la herramienta externa [fit3-flasher de yuriyurin](https://github.com/yuriyurin/fit3-flasher) y sigue su documentación original.
-5. Conecta el reloj desde el PC mediante Bluetooth serial/SPP, si así lo requieren las instrucciones de la herramienta. Si la conexión falla o el firmware no coincide, detente.
-6. Selecciona el archivo de v2 **`fit3-apps-ui-v28.bin`** solo si ese nombre corresponde al paquete adjunto en la publicación que descargaste. No cambies el nombre de otro binario para hacerlo coincidir.
-7. Verifica nuevamente el modelo y la compatibilidad antes de iniciar.
-8. No desconectes el reloj ni interrumpas el proceso durante la instalación.
-9. Cuando termine, comprueba por separado el launcher, la Galería, el teclado y los juegos.
-
-Para actualizar desde una versión anterior, no es necesario volver al firmware original ni restablecer de fábrica si la actualización es compatible. **No instales saltos entre versiones que no hayan sido validados.**
-
-No utilices comandos destructivos como `FORMAT`, `SHIPMODE` o `DELLBTADDR`.
-
-## 6. Recuperación y solución de problemas
-
-- **Toques que no responden:** v2 mejora considerablemente la respuesta táctil, pero pueden persistir fallos ocasionales. No se garantiza que todas las interacciones puedan recuperarse.
-- **Teclado con retraso o teclas adicionales:** es un problema conocido y poco frecuente. Evita asumir que el teclado es adecuado para uso diario hasta que se optimice.
-- **Galería:** la transferencia de fotos se corrigió y se reporta estable; conserva copias de las imágenes importantes en el PC.
-- **Juego congelado:** sal del juego si puedes. Super Hex no se recomienda en el estado actual.
-- **Reloj bloqueado o instalación interrumpida:** utiliza únicamente un procedimiento de recuperación verificado para tu modelo y firmware. No se garantiza que todos los fallos sean recuperables.
-
-Que el paquete compile, pase pruebas en PC o sea aceptado por un validador no demuestra por sí solo que esté libre de errores en el reloj físico.
-
-## 7. Créditos y agradecimientos
-
-**Desarrollado por DiegOS Studio.**
-
-- **Musicalista — FreeMyFit3:** proyecto de referencia y base de trabajo.  
-  https://github.com/Musicalista/freemyfit3
-- **yuriyurin — fit3-flasher:** herramienta externa relacionada con el flasheo y la comunicación con la Galaxy Fit3.  
-  https://github.com/yuriyurin/fit3-flasher
-- **LVGL:** biblioteca gráfica utilizada por la interfaz.
-- **Cubo:** inspirado en la jugabilidad de Geometry Dash.
-- **Super Hex:** inspirado en Super Hexagon.
-
-Estos créditos e inspiraciones no implican afiliación ni autorización oficial de sus titulares. Los nombres y derechos de sus respectivos propietarios siguen perteneciendo a ellos.
-
-## 8. Responsabilidad y advertencias
-
-Project Beyond se proporciona con fines experimentales y educativos, **tal como está y sin garantía de funcionamiento**.
-
-Modificar el software de un dispositivo puede ocasionar fallos, pérdida de datos, bloqueos, problemas de conectividad o la necesidad de recuperar el firmware. En determinadas circunstancias, el dispositivo podría quedar inutilizable.
-
-El desarrollador no garantiza:
-
-- Compatibilidad con dispositivos o firmwares distintos de los indicados.
-- Ausencia de errores o pérdida de datos.
-- Funcionamiento perfecto de la pantalla táctil, las aplicaciones o los juegos.
-- Que todos los fallos puedan solucionarse mediante un restablecimiento o una reinstalación.
-- Que exista un método de recuperación funcional en todas las situaciones.
-
-Instala la modificación únicamente si comprendes los riesgos. Eres responsable de comprobar la compatibilidad, proteger tus datos y decidir si deseas continuar.
-
-Estas advertencias no pretenden excluir responsabilidades que legalmente no puedan excluirse.
-
-## 9. Distribución y estado del proyecto
-
-Project Beyond es un proyecto independiente de DiegOS Studio. Samsung, Geometry Dash y Super Hexagon no patrocinan ni respaldan esta modificación.
-
-Distribuye únicamente archivos para los que tengas permiso. No incluyas ni redistribuyas firmware original de Samsung sin autorización. La licencia del código derivado debe revisarse antes de establecer condiciones de redistribución.
-
-**Project Beyond v2 se centra en la mejora de la respuesta táctil.** La mejora se ha observado en el reloj físico del desarrollador. El teclado todavía puede presentar retrasos y pulsaciones adicionales ocasionales; el error de transferencia de fotos sigue pendiente, y Super Hex continúa inestable.
-
-**Project Beyond: más posibilidades para la Galaxy Fit3, con transparencia sobre sus límites.**
+Wear Fit se distribuye como una modificación experimental. Haz copias de seguridad, comprueba la compatibilidad y conserva un método de recuperación antes de instalar.

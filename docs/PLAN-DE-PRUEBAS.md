@@ -1,33 +1,13 @@
-# Plan de pruebas — v24
+# Plan de pruebas de Wear Fit 1
 
-Las pruebas de host no sustituyen las pruebas en la Galaxy Fit3 real. Registrar firmware, condiciones y resultado de cada ensayo.
+Registra modelo, firmware base, versión de Wear Fit, archivo instalado, Android y versión de Beyond Bridge. Indica qué pruebas se ejecutaron en emulación y cuáles en el reloj.
 
-## Antes de probar
-
-- [ ] Confirmar que el reloj está en stock AZA3 y arranca.
-- [ ] Revisar batería (≥50 %) y desconectar otros enlaces Bluetooth.
-- [ ] Seguir el procedimiento de seguridad y recuperación.
-- [ ] No instalar v24 directamente sobre v12.
-
-## Pruebas en el reloj
-
-- [ ] Launcher: tocar cada fila sin deslizar.
-- [ ] Galería: abrir una foto, cerrar y repetir varios toques.
-- [ ] Teclado: pulsar teclas en diferentes zonas y probar respuesta rápida.
-- [ ] Overlay: arrastrar en zona superior, central e inferior; anotar si Ajustes se mueve.
-- [ ] Super Hex: comprobar que X cierra desde título y partida.
-- [ ] Cubo: revisar respuesta táctil y rendimiento.
-- [ ] Anotar cierres inesperados, toques equivocados y latencia percibida.
-
-## Reporte mínimo
-
-- Firmware instalado:
-- Archivo probado:
-- ¿Arranca?: sí/no
-- Launcher responde:
-- Galería responde:
-- Teclado responde:
-- ¿Se mueve Ajustes?: arriba/centro/abajo/ninguna
-- X de Super Hex:
-- FPS o fluidez observada:
-- Errores/reinicios:
+- [ ] Confirmar arranque, bienvenida e Información de software tras actualizar.
+- [ ] Abrir apps del sistema y de Wear Fit desde el cajón y comprobar el retorno a la carátula.
+- [ ] Probar el gesto de entrada y salida de los controles rápidos, cambiar de página y ajustar el brillo.
+- [ ] Abrir una notificación compatible, responder y comprobar el acceso a la bandeja original.
+- [ ] Transferir fotos y probar el zoom 1×, 2× y 3×, el arrastre y el cambio de imagen.
+- [ ] Crear, editar y borrar notas hasta el límite de seis y comprobar que el teclado se cierre.
+- [ ] Vincular Beyond Bridge, recibir y enviar mensajes de WhatsApp y comprobar la reconexión.
+- [ ] Abrir Cámara desde el reloj, comprobar la vista previa y confirmar que el disparo se guarda en el teléfono.
+- [ ] Completar niveles de Órbita Rota y confirmar que el progreso persiste.

@@ -1,62 +1,52 @@
 <div align="center">
 
-# PROJECT BEYOND
-### Galaxy Fit3 · SM-R390 · R390XXU0AZA3
+# Wear Fit 1
 
-**Beyond the limits of your device.**  
-Un proyecto independiente de **DiegOS Studio**.
+**Project Beyond v3 · DiegOS Studio**
 
-[Web interactiva](./index.html) · [LEEME antes de instalar](./LEEME-ANTES-DE-INSTALAR.md) · [Estado actual](./docs/ESTADO-ACTUAL.md) · [Instalación](./docs/INSTALACION.md) · [Publicaciones](https://github.com/Diegoxde/project-beyond/releases)
+Una nueva interfaz para la **Samsung Galaxy Fit3**.
+
+[Descargar Wear Fit 1](https://github.com/Diegoxde/project-beyond/releases/tag/3.0.0) · [Léeme antes de instalar](./LEEME-ANTES-DE-INSTALAR.md) · [Página de presentación](./index.html)
 
 </div>
 
+![Presentación de Wear Fit 1](./assets/wear-fit-1.jpg)
+
+Wear Fit adapta ideas de navegación de Wear OS y One UI Watch a la pantalla rectangular y al firmware de la Fit3. Las apps del reloj y las de Project Beyond comparten un mismo cajón.
+
+| Novedad | Qué incluye |
+| --- | --- |
+| **Cajón de aplicaciones** | Desplazamiento vertical y apertura circular desde el icono que tocas. |
+| **Centro de control** | Brillo, controles rápidos, hora, batería e indicadores de conexión. |
+| **Notificaciones** | Tarjetas animadas con iconos, detalle y respuesta en avisos compatibles. La bandeja de Samsung sigue accesible. |
+| **Cámara remota** | Visor de la cámara trasera del teléfono desde la muñeca y disparo con temporizador de tres segundos. |
+| **Galería** | Hasta 24 fotos, zoom 2× y 3× con doble toque y cambio de foto por deslizamiento. |
+| **WhatsApp** | Hasta cinco conversaciones recientes, con hasta 20 mensajes en la más reciente. Incluye envío, emojis y stickers estáticos recientes. |
+| **Notas y QWERTY** | Hasta seis notas guardadas en el reloj y un teclado compartido con WhatsApp y las respuestas compatibles. |
+| **Órbita Rota** | Diez niveles originales, portales de nave, onda y rueda, y progreso guardado. |
+| **Arranque y bienvenida** | Animación de Wear Fit, recorrido inicial de cinco pantallas y versiones en Información de software. |
+
+## Compatibilidad y descargas
+
+- **Reloj.** Samsung Galaxy Fit3 **SM-R390** con firmware base **R390XXU0AZA3**. El archivo del reloj es `WEARFIT-for-fit3.bin`.
+- **Teléfono.** `BeyondBridge-v1.apk` requiere **Android 8.0 o superior** y **ARM64**. Esta app es necesaria para WhatsApp, el visor de Cámara remota y el envío de fotos desde Android.
+- **Paquete.** Los dos archivos y el léeme están incluidos en el ZIP de la [publicación de Wear Fit 1](https://github.com/Diegoxde/project-beyond/releases/tag/3.0.0).
+
 > [!WARNING]
-> **Project Beyond v2 es experimental.** La respuesta táctil mejoró notablemente. La Galería y la transferencia de fotos se reportan estables tras corregir el problema de transferencias repetidas. El teclado aún puede presentar retrasos y registrar teclas adicionales; Cubo puede tener pausas ocasionales y Super Hex continúa inestable.
+> Wear Fit modifica el firmware. Confirma el modelo y la versión base, respalda tus datos y ten a mano un método de recuperación que hayas comprobado. Consulta la [guía de instalación y recuperación](./docs/INSTALACION.md) y los [SHA-256 de los archivos](./LEEME-ANTES-DE-INSTALAR.md#compatibilidad-y-archivos).
 
-## ¿Qué es Project Beyond?
+[Estado actual y límites](./docs/ESTADO-ACTUAL.md) · [Historial de versiones](./releases/README.md) · [Reportar un problema](https://github.com/Diegoxde/project-beyond/issues)
 
-Project Beyond modifica componentes adicionales de la interfaz de la Samsung Galaxy Fit3 para experimentar con aplicaciones, juegos y nuevas formas de interacción. Incluye el launcher Apps extras, Galería, teclado QWERTY y juegos. No es un sistema operativo nuevo ni un producto oficial de Samsung.
+## Apoya a Project Beyond
 
-## Estado actual reportado por el desarrollador
-
-| Función | Estado en v2 |
-|---|---|
-| Pantalla táctil | Mejoró notablemente; los fallos son poco frecuentes en las pruebas actuales. |
-| Launcher Apps extras | Responde mucho mejor, aunque puede presentar fallos ocasionales. |
-| Galería y transferencia de fotos | Estables según las pruebas actuales; el problema de transferencias repetidas fue corregido. |
-| Teclado QWERTY | Funciona; a veces presenta un pequeño retraso o registra dos o tres teclas adicionales. |
-| Cubo | Jugable; puede congelarse brevemente en ocasiones. Inspirado en Geometry Dash. |
-| Super Hex | Continúa inestable y no se recomienda para jugar con regularidad por ahora. Inspirado en Super Hexagon. |
-
-Estos estados reflejan las pruebas reportadas por el desarrollador en un reloj físico; no garantizan el mismo comportamiento en todos los dispositivos.
-
-## Compatibilidad
-
-Project Beyond está destinado al **Samsung Galaxy Fit3 SM-R390**, con firmware base **R390XXU0AZA3**. No instales el paquete en otros modelos o firmwares sin verificar su compatibilidad.
-
-Consulta el [LEEME antes de instalar](./LEEME-ANTES-DE-INSTALAR.md) y la guía de [instalación y recuperación](./docs/INSTALACION.md). Conserva una copia del firmware original y verifica que existe un procedimiento de recuperación compatible antes de instalar. No uses comandos `FORMAT`, `SHIPMODE` ni `DELLBTADDR`.
-
-## 💚 Apoya a Project Beyond
-
-¿Quieres apoyar el desarrollo de Project Beyond? Puedes colaborar mediante Yape. Cada aporte ayuda a que el proyecto siga creciendo.
-
-### 📲 Dona por Yape
-
-Escanea el código QR desde la aplicación Yape para realizar tu donación.
+Puedes apoyar el desarrollo de DiegOS Studio mediante Yape.
 
 ![Código QR para donaciones por Yape](./assets/yape_qr_2026-10-22T19-02-26.png)
 
-**Titular:** Estela Aurora Chicoma Perleche
-
-¡Gracias por apoyar a Project Beyond! 💚
+**Titular** · Estela Aurora Chicoma Perleche
 
 ## Créditos
 
-- [FreeMyFit3 — Musicalista](https://github.com/Musicalista/freemyfit3), proyecto base.
-- [fit3-flasher — yuriyurin](https://github.com/yuriyurin/fit3-flasher), herramienta externa de instalación.
-- [LVGL](https://lvgl.io/), biblioteca gráfica.
-- Cubo toma inspiración de Geometry Dash; Super Hex, de Super Hexagon.
+Gracias a Musicalista por FreeMyFit3, a yuriyurin por fit3-flasher y a la comunidad que probó las versiones durante el desarrollo. [Licencias y atribuciones](./docs/LICENCIAS-Y-ATRIBUCIONES.md)
 
-Project Beyond no está afiliado, patrocinado ni certificado por Samsung ni por los autores de los juegos citados. El proyecto se proporciona con fines experimentales, tal como está y sin garantía de funcionamiento. Modificar el software puede provocar fallos, pérdida de datos o dejar el dispositivo inutilizable.
-
-**Project Beyond: más posibilidades para la Galaxy Fit3, con transparencia sobre sus límites.**
+Project Beyond es un proyecto independiente de **DiegOS Studio**. Samsung, Google y WhatsApp no patrocinan ni respaldan esta modificación.

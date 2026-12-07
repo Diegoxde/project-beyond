@@ -1,26 +1,11 @@
-# Publicación — Project Beyond
+# Publicaciones de Project Beyond
 
-## Versión 1
+| Publicación | Qué incluye |
+| --- | --- |
+| [Wear Fit 1 · Project Beyond v3](https://github.com/Diegoxde/project-beyond/releases/tag/3.0.0) | Cajón de aplicaciones, Centro de control, notificaciones, Cámara remota, Galería, WhatsApp, Notas y Órbita Rota. |
+| [Project Beyond Old System](https://github.com/Diegoxde/project-beyond/releases/tag/2.1.0) | Versión anterior del proyecto, con la interfaz histórica de Apps extras. |
+| [Project Beyond v2](https://github.com/Diegoxde/project-beyond/releases/tag/2.0.0) | Mejora de la respuesta táctil del launcher, la Galería y el teclado. |
+| [Corrección de transferencia de fotos](https://github.com/Diegoxde/project-beyond/releases/tag/fotos-html) | Actualización de la herramienta anterior de transferencia. |
+| [Project Beyond v1](https://github.com/Diegoxde/project-beyond/releases/tag/FIT3) | Primera publicación del proyecto. |
 
-La primera publicación de Project Beyond se identifica como **versión 1**. Los números de versiones internas de desarrollo no se utilizan como nombre de la publicación.
-
-- **Dispositivo objetivo:** Samsung Galaxy Fit3 SM-R390.
-- **Firmware base:** R390XXU0AZA3.
-- **Archivo previsto:** `Proyect Beyond.bin`.
-- **Estado:** experimental; probado en un reloj real.
-
-Antes de instalar, lee [LEEME ANTES DE INSTALAR](../LEEME-ANTES-DE-INSTALAR.md) y [Instalación y recuperación](../docs/INSTALACION.md).
-
-## Estado de los archivos
-
-Esta página documenta la publicación, pero no significa que exista un binario adjunto. Descarga el archivo únicamente cuando aparezca publicado explícitamente en los activos de la release. No se incluye firmware original de Samsung.
-
-## Limitaciones conocidas
-
-- La galería funciona, pero una nueva transferencia desde el instalador HTML del PC puede reemplazar las fotos anteriores.
-- Cubo es jugable, con pausas ocasionales de alrededor de medio segundo.
-- Super Hex sigue inestable y no se recomienda jugarlo.
-- El launcher y el teclado han mejorado, pero pueden perder toques. Apagar y encender la pantalla puede servir como solución temporal.
-- El teclado continúa siendo experimental e inconsistente.
-
-La publicación debe incluir, cuando esté disponible, el binario permitido para distribución, su checksum, instrucciones y limitaciones. No se declara estabilidad ni recuperación garantizada.
+Para Wear Fit 1, consulta el [léeme de instalación y compatibilidad](../LEEME-ANTES-DE-INSTALAR.md). Para una versión anterior, usa las instrucciones de su propia publicación.

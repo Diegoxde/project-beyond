@@ -11,3 +11,12 @@ Antes de publicar código fuente:
 - Elegir una licencia solo después de esa revisión.
 
 Galaxy Fit3 y Samsung son marcas de sus respectivos titulares. Project Beyond es un proyecto independiente, no afiliado, patrocinado ni certificado por Samsung.
+
+## Atribuciones de Wear Fit 1
+
+- [FreeMyFit3 — Musicalista](https://github.com/Musicalista/freemyfit3) · proyecto base.
+- [fit3-flasher — yuriyurin](https://github.com/yuriyurin/fit3-flasher) · herramienta externa de instalación.
+- [LVGL](https://github.com/lvgl/lvgl) · biblioteca gráfica.
+- [Cube Dash — Roy Ashbrook](https://github.com/royashbrook/clonedash/tree/1dc6745054e94797a7fd9ac461419371adfbc1d2) · base de parte de la lógica de plataformas de Órbita Rota, bajo licencia MIT.
+- [whatsmeow](https://github.com/tulir/whatsmeow) · biblioteca de vinculación.
+- [Noto Emoji](https://github.com/googlefonts/noto-emoji) · arte de emojis.
